@@ -5,5 +5,6 @@ Small KiCad boards built as practice for my [machine health node](https://github
 | # | Project | What I practiced | Status |
 |---|---------|------------------|--------|
 | 1 | [LED board](01-led-board/) | Full flow: schematic, ERC, footprints, layout, routing, DRC, 3D view | Done, ERC and DRC clean |
+| 2 | [555 timer blinker](02-555-blinker/) | Passive footprints, power flags, ground pour, silkscreen, Gerber and drill export | Done, ERC and DRC clean, Gerbers checked |
 
 More projects will be added to this table as they are finished.
