@@ -41,7 +41,7 @@ The written spec and parts requirements are in `spec.txt`.
 ## Checks
 
 - ERC: 0 errors, 0 warnings
-- DRC: 0 errors, 0 unconnected items, 0 schematic parity problems, 1 warning (the J1 outline on the silkscreen touches the board edge, so the fab will clip it; this is cosmetic)
+- DRC: 0 errors, 0 unconnected items, 0 schematic parity problems
 - Exported Gerber and drill files opened in KiCad's Gerber Viewer: the outline is closed; the bottom copper is a solid plane ending about 0.5 mm inside the edge, with thermal spokes on the GND pads and full clearance rings around the VIN and 5V pads; and the drill file has 9 holes (four 1.3 mm terminal holes and five 0.3 mm vias)
 - Not fabricated, not tested
 
