@@ -1,0 +1,22 @@
+03-buck-converter spec
+
+Input:       7 V to 24 V DC (a 12 V adapter is the typical case)
+Output:      5 V, rated up to 2 A (chip limit; real limit depends on layout)
+Converter:   AP63205 synchronous buck, fixed 5 V
+Connectors:  2-pin screw terminal in, 2-pin screw terminal out
+Test points: VIN, 5V, GND
+Board:       2 layers, about 30 x 25 mm
+Assembly:    hand soldered, 0603 or larger passives, TSOT-26 chip
+Purpose:     efficient 5 V rail for later boards, replaces a linear regulator
+
+Parts
+U1  AP63205WU-7, TSOT-26 package
+L1  4.7 uH, Bourns SRN6045TA-4R7M, semi-shielded, footprint L_Bourns_SRN6045TA
+C1  10 uF ceramic, X7R, rated 35 V or more (input), 1206
+C2  22 uF ceramic, X5R or X7R, rated 10 V or more (output), 1206
+C3  22 uF ceramic, same as C2 (the datasheet uses 2 x 22 uF)
+C4  100 nF ceramic, 0603, between BST and SW (bootstrap)
+J1  2-pin screw terminal, input
+J2  2-pin screw terminal, output
+TP1-TP3  test points: VIN, 5V, GND
+EN pin tied to VIN (datasheet Figure 1); FB pin tied to the 5V output.
